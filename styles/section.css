@@ -129,3 +129,141 @@
     }
 }
 
+#contacts {
+
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+
+    & > div:first-of-type {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+
+        span {
+            color: var(--purple);
+            font: var(--subtitle);
+        }
+
+        h2 {
+            color: var(--gray-100);
+            font: var(--title-md);
+        }
+
+        p {
+            color: var(--gray-200);
+            font: var(--text-md);
+        }
+    }
+
+    & > div:last-of-type {
+
+        display: grid;
+        justify-content: center;
+        gap: 16px;
+        
+        .button {
+            background-color: var(--gray-400);
+            width: 400px;
+            height: 68px;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid transparent;
+            cursor: pointer;
+
+            transition: all .3s;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            & > div:first-of-type {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+
+                .linkedin {
+                    background-image: url(../assets/icons/LinkedinLogo.svg);
+                    background-size: cover;
+                    width: 28px;
+                    height: 28px;
+                }
+
+                .instagram {
+                    background-image: url(../assets/icons/InstagramLogo.svg);
+                    background-size: cover;
+                    width: 28px;
+                    height: 28px;
+                }
+
+                .github {
+                    background-image: url(../assets/icons/GithubLogo.svg);
+                    background-size: cover;
+                    width: 28px;
+                    height: 28px;
+                }
+
+                .email {
+                    background-image: url(../assets/icons/EnvelopeSimple.svg);
+                    background-size: cover;
+                    width: 28px;
+                    height: 28px;
+                }
+
+                p {
+                    font: var(--text-md);
+                    color: var(--gray-200);
+                }
+            }
+
+            span {
+                background-image: url(../assets/icons/ArrowUpRight.svg);
+                background-size: cover;
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        .button:hover {
+            border: 1px solid var(--blue);
+
+            span {
+                background-image: url(../assets/icons/ArrowUpRightHover.svg);
+                background-size: cover;
+                width: 20px;
+                height: 20px;
+            }
+
+            & > div:first-of-type {
+                .linkedin {
+                    background-image: url(../assets/icons/LinkedinLogoHover.svg);
+                    background-size: cover;
+                    width: 28px;
+                    height: 28px;
+                }
+
+                .instagram {
+                    background-image: url(../assets/icons/instaHover.svg);
+                    background-size: cover;
+                    width: 28px;
+                    height: 28px;
+                }
+
+                .github {
+                    background-image: url(../assets/icons/gitHover.svg);
+                    background-size: cover;
+                    width: 28px;
+                    height: 28px;
+                }
+
+                .email {
+                    background-image: url(../assets/icons/emailHover.svg);
+                    background-size: cover;
+                    width: 28px;
+                    height: 28px;
+                }
+            }
+        }
+    }
+}

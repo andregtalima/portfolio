@@ -32,19 +32,27 @@
     box-sizing: border-box;
 }
 
+header {
+    background-image: url(../assets/images/Background_Intro.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
 main {
-    padding-inline: 120px;
     background-color: var(--gray-500);
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-header {
-    background-image: url(../assets/images/Background_Intro.png);
+footer {
+    background-image: url(../assets/images/Background_Contacts.png);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+
+    padding-block: 128px 200px;
 }
 
 .container {
