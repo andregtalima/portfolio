@@ -25,3 +25,14 @@
     --text-md: 16px/140% var(--font-maven);
     --text-sm: 14px/140% var(--font-maven);
 }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1366px;
+    margin-inline: auto;
+}
