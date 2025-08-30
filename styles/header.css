@@ -1,14 +1,15 @@
 #header {
     background-image: url(../assets/images/Background_Intro.png);
-    background-size: contain;
+    background-size: cover;
     background-repeat: no-repeat;
-    height: 100vh;
+    background-position: center;
+    
 
     display: flex;
     flex-direction: column;
     align-items: center;
 
-    padding-block: 120px 183px;
+    padding-top: 120px;
     gap: 56px;
 
     .info {
@@ -32,10 +33,37 @@
             color: var(--gray-100);
         }
 
-        p {
+        p:last-of-type {
             font: var(--text-sm);
             color: var(--gray-300);
             margin-top: 16px;
+            margin-bottom: 80px;
         }
+    }
+
+    .stacks {
+        display: grid;
+        grid-auto-flow: column;
+        justify-content: center;
+        column-gap: 16px;
+        margin-bottom: 54px;
+
+        .stack {
+            display: flex;
+            align-items: center;
+            background-color: var(--gray-400);
+            padding: 8px 16px;
+            border-radius: 999px;
+            gap: 8px;
+
+            span {
+                font: var(--text-md);
+                color: var(--gray-200);
+            }
+        }
+    }
+
+    .divisor {
+        margin-bottom: 54px;
     }
 }
