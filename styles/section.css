@@ -92,6 +92,40 @@
                 color: var(--gray-100);
             }
         }
+
+        & div:last-of-type {
+
+            display: grid;
+            grid-auto-flow: column;
+            gap: 24px;
+
+            .card {
+                border: 1px solid var(--gray-500);
+                padding: 20px;
+                border-radius: 12px;
+
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                gap: 20px;
+
+                & div:last-of-type {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 8px;
+
+                    h3 {
+                        font: var(--title-sm);
+                        color: var(--gray-100);
+                    }
+
+                    p {
+                        font: var(--text-sm);
+                        color: var(--gray-200);
+                    }
+                }
+            }
+        }
     }
 }
 

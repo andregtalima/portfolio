@@ -40,6 +40,13 @@ main {
     align-items: center;
 }
 
+header {
+    background-image: url(../assets/images/Background_Intro.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
 .container {
     max-width: 1366px;
     margin-inline: auto;
