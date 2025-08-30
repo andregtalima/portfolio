@@ -32,6 +32,14 @@
     box-sizing: border-box;
 }
 
+main {
+    padding-inline: 120px;
+    background-color: var(--gray-500);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .container {
     max-width: 1366px;
     margin-inline: auto;
